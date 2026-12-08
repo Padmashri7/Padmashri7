@@ -57,6 +57,7 @@ I enjoy exploring complex datasets, uncovering patterns, building predictive mod
 | [⚙️ Predictive Maintenance](https://github.com/Padmashri7/predictive-maintenance-reliability-intelligence) | Predictive Modelling | Python, Pandas, Scikit-learn | Developed a machine learning project to predict potential equipment failures and support proactive maintenance planning. |
 | 📊 [Sales Performance Dashboard](https://github.com/Padmashri7/sales-performance-dashboard-excel) | Data Analytics | Excel, Data Cleaning, Pivot Tables, Dashboard | Cleaned and analysed sales data, created pivot tables and developed an interactive dashboard to explore revenue trends, regional performance, sales channels and product categories. |
 | 🗄️ [Parks and Recreation SQL Analysis](https://github.com/Padmashri7/parks-and-recreation-sql-analysis) | SQL Analysis | MySQL, SQL, Joins, CTEs, Window Functions | Built a relational database and explored employee demographics, salaries and departments using SQL filtering, aggregation, joins, subqueries, window functions and stored procedures. |
+| 📊 [E-Commerce Sales Performance Analysis](https://github.com/Padmashri7/ecommerce-sales-performance-analysis) | Data Analytics | SQL, Google Sheets, Data Cleaning, Pivot Tables, Dashboard | Analysed 1,000 e-commerce records using SQL and Google Sheets. Built an interactive dashboard to explore revenue trends, regional performance, order status and top-performing products. |
 ---
 
 ## 🎯 Currently Focusing On
